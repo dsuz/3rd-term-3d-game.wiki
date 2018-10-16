@@ -24,3 +24,23 @@
   - MovingPlatform のパラメーターを変えてみて、どのように動きが変わるのか確認する
   - MovingPlatform と Coin を組み合わせ、高いところにある「止まっている」コインを取るようなステージを作り、実際に取れることを確認する
   - MovingPlatform と Coin を組み合わせて、高いところにある「床と一緒に動く」コインを取るようなステージを作り、実際に取れることを確認する
+
+# エフェクトを追加する (particle systems)
+- Standard Assets の ParticleSystems をインポートする
+- ExplosionMobile をシーンに置いてみて、どんなエフェクトなのかを確認する
+- CoinController のコードを更新する
+- Coin オブジェクトの Inspector の設定に ExplosionMobile をアサインし、動作確認する → コインを取って爆発したらOK
+
+- 課題
+  - 上と同じやり方で、「ゴールしたら花火が上がる」ようにしてください
+
+# ゲーム全体を制御する
+- 空の GameObject を Manager という名前でシーンに作る **（名前は大文字小文字まで一致させること）**
+- スクリプトを追加する
+- CoinController, GoalController を更新する
+- 実行して、以下の時にログが出ることを確認する
+  - ゲーム開始時
+  - コイン取得時
+  - ゴール時
+  - タイムオーバー時
+
