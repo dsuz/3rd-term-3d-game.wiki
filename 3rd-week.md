@@ -60,6 +60,7 @@
     - Alignment: 中央寄せ、中央寄せ
     - Horizontal Overflow: Overflow
     - Vertical Overflow: Overflow
+  - 上記の Text はリッチテキストを使って書式を指定している。どのような書式が指定できるかはマニュアルの[リッチテキスト](https://docs.unity3d.com/ja/current/Manual/StyledText.html)に説明がある。
 - Start オブジェクトに Animation コンポーネントを追加する
 - Hierarchy で Start オブジェクトを選んだ状態で Animation ウインドウを開き、Create ボタンをクリックし、GameStart.anim という名前で保存する
 - Inspector から Start オブジェクト - Animation コンポーネント - Animation フィールドに GameStart をアサインする
@@ -77,5 +78,6 @@
 - [GameManager スクリプト](https://github.com/dsuz/3rd-term-3d-game/blob/8a95735bc6f067bf9baabf08dd7867de5f289e0b/Assets/GameManager.cs)を更新する
 - Manger オブジェクト - GameManager コンポーネント - Start Anim に、シーン内の Start オブジェクトをアサインする
 - シーンを再生して動作を確認する。Game Start! のアニメーションが終わってから BGM が鳴って Time の更新が始まれば OK です。
+- これは uGUI に対してアニメーションクリップを割り当てることで動きを作っている。詳しいやり方や仕組みについては「uGUI アニメーション」で検索するとよいでしょう（例: [uGUIでAnimatorを使う：AnimationClipを作成、再生する](http://redfreshet.com/2015/09/17/unity_animator_2/)）
 
 **課題:** 同じように演出を加えた文字をゴール時にも表示するようにしてください。
