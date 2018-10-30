@@ -52,7 +52,7 @@ packages/3d/characters/mr-mo-character-57859)
 - Goblin のモデルはデフォルトで Rig の Animation Type が Generic になっているので、これを Humanoid に変更しましょう
 
 ## アニメーションを制御するスクリプトを作る
-- スクリプト EnemyController を新規に作り、Monkey オブジェクトに追加する。
+- スクリプト [EnemyController](https://github.com/dsuz/3rd-term-3d-game/blob/555227e31d50f5946e2441f4290a84726ad37a7b/Assets/EnemyController.cs) を新規に作り、Monkey オブジェクトに追加する。
 - Monkey に Sphere Collider と、まだ追加されていなかったら Character Controller を追加し、それぞれ次のように設定する
   - Character Controller
     - Center - Y: 1 （足元を合わせる）
@@ -67,7 +67,7 @@ packages/3d/characters/mr-mo-character-57859)
 Goblin も Monkey と同じようにプレイヤーを追いかけ、近づいたら攻撃するようにしてください。
 
 ## 攻撃の仕組みを追加する
-- スクリプト AttackController を新規に作る
+- スクリプト [AttackController](https://github.com/dsuz/3rd-term-3d-game/blob/e00f556d4465c5fc30a7b78d0cf51e9e52c84629/Assets/AttackController.cs) を新規に作る
 - Monkey の子オブジェクトとして 3D Object - Sphere を追加し、名前を AttackArea に変える
 - AttackArea の位置を次のように調整する
   - Transform - Position - X: 0
@@ -78,7 +78,7 @@ Goblin も Monkey と同じようにプレイヤーを追いかけ、近づい�
   - Transform - Scale - Z: 1.5
   - Sphere Collider - Is Trigger: true
 - AttackArea に AttackController コンポーネントを追加する
-- スクリプト EnemyController を更新する
+- スクリプト [EnemyController](https://github.com/dsuz/3rd-term-3d-game/blob/e00f556d4465c5fc30a7b78d0cf51e9e52c84629/Assets/EnemyController.cs) を更新する
 - Assets から PunchAnim を選択した状態で Animation ウインドウを開く
   - Time が 0:08 と 0:20 の場所にアニメーションイベントを追加する
   - 0:08 のアニメーションイベントには ActivateAttack() を、0:20 のアニメーションイベントには DeactivateAttack() をそれぞれ割り当てる
