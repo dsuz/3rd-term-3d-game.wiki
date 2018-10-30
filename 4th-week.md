@@ -18,7 +18,7 @@ packages/3d/characters/mr-mo-character-57859)
 ## アニメーション遷移を作る
 - Project ウインドウで /Assets/ フォルダを選んだ状態で、メニューから Assets > Create > Animator Controller を選んで新しいアセットを作り、名前を MonkeyAnimController に変える
 - Project ウインドウで MonkeyAnimController を選んだ状態で、Animator ウインドウを表示する
-- 右クリック > Create State > Empty を２回繰り返してステートを３つ作る。色のついているものの名前を Idle に変える。他の２つはそれぞれ Walk、Attack という名前に変える
+- 右クリック > Create State > Empty を２回繰り返してステートを３つ作る。色のついているものの名前を Idle に変える。他の２つはそれぞれ Walk、Attack という名前に変える ![image](images/4th_week/3states.png)
 - 各ステートを以下のように設定する
   - Idle
     - Motion: HumanoidCrouchIdle
@@ -27,8 +27,8 @@ packages/3d/characters/mr-mo-character-57859)
     - Speed: 5
   - Attack
     - Motion: PunchAnim
-- Parameters として、Speed (Float) と Attack (Trigger) を追加する
-- 各ステートを右クリック > Make Transition を選び、次のように矢印（Transition、遷移）を繋げる
+- Parameters として、Speed (Float) と Attack (Trigger) を追加する ![image](images/4th_week/parameters.png)
+- 各ステートを右クリック > Make Transition を選び、次のように矢印（Transition、遷移）を繋げる  ![image](images/4th_week/transitions.png)
 - 各 Transition を以下のように設定する
   - Idle → Walk
     - Has Exit Time: false
@@ -80,7 +80,7 @@ Goblin も Monkey と同じようにプレイヤーを追いかけ、近づい�
 - AttackArea に AttackController コンポーネントを追加する
 - スクリプト [EnemyController](https://github.com/dsuz/3rd-term-3d-game/blob/e00f556d4465c5fc30a7b78d0cf51e9e52c84629/Assets/EnemyController.cs) を更新する
 - Assets から PunchAnim を選択した状態で Animation ウインドウを開く
-  - Time が 0:08 と 0:20 の場所にアニメーションイベントを追加する
+  - Time が 0:08 と 0:20 の場所にアニメーションイベントを追加する ![image](images/4th_week/animEvent.png)
   - 0:08 のアニメーションイベントには ActivateAttack() を、0:20 のアニメーションイベントには DeactivateAttack() をそれぞれ割り当てる
 - Monkey オブジェクトの Enemy Controller コンポーネントの Attack Area に AttackArea オブジェクトをアサインする
 - 実行して動作確認する。Monkey が攻撃する時に白い球が現れ、それに当たるとプレイヤーが跳ね飛ばされれば OK です。
