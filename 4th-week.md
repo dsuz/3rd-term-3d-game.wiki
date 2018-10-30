@@ -6,8 +6,7 @@
 ## アセットをダウンロードする
 
 - 以下の２つのアセットをプロジェクトにインポートする
-  - 3D モデルの [Mr. Mo Character](https://assetstore.unity.com/
-packages/3d/characters/mr-mo-character-57859)
+  - 3D モデルの [Mr. Mo Character](https://assetstore.unity.com/packages/3d/characters/mr-mo-character-57859)
   - 3D モデルの [Fighter Pack Bundle FREE](https://assetstore.unity.com/packages/3d/animations/fighter-pack-bundle-free-36286)
 - アニメーションのプレビューを確認する
   - Project ウインドウから /Assets/Fighter Pack Bundle FREE/Berserker Fighter Mecanim Animation Pack FREE/Animations/Berserker@Punch を展開して Punch を選択する
