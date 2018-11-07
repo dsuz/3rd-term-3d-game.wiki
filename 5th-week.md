@@ -145,3 +145,9 @@ Character Controller の機能を確認するためのマップを作りまし�
 ## 課題 2
 
 ThirdPersonViewController を修正して、右クリックを押しながらマウスを上下に動かした時に視点を上下に動かす機能を追加してみましょう。細かい仕様はお任せするので、できる範囲で自由に作ってみてください。
+
+# おまけ
+
+- [iTween](https://assetstore.unity.com/packages/tools/animation/itween-84) をインポートする
+- [SwitchCameras.unitypackage
+](https://www.dropbox.com/s/nv0n7imqwmg7etn/SwitchCameras.unitypackage?dl=0) をインポートする
