@@ -48,7 +48,7 @@
 ## TextMesh Pro を使って飾り文字を作る
 
 - TextMesh Pro をインポートする
-  - Unity 2018 の場合は最初から入っている。Profect の Packages に入っていない場合はメニューの Window > Package Manager からインストールする
+  - Unity 2018 の場合は最初から入っている。Project の Packages に入っていない場合はメニューの Window > Package Manager からインストールする
   - Unity 2017 の場合は Asset Store [（リンク）](https://assetstore.unity.com/packages/essentials/beta-projects/textmesh-pro-84126) からインポートする
 - メニューの [GameObject] -> [UI] -> [TextMesh Pro -Text] を選んでオブジェクトを作り、作られたオブジェクトの名前を "TextMeshPro Text" から TitleText に変える
 - TitleText の位置を適当に調整する - Reset Position してから Rect Transform - Pos Y を大きくするとちょうどよいでしょう
