@@ -61,6 +61,14 @@
   - Font Size は大きくした方がよいでしょう。その時に２行にまたがってほしくない場合などは Alignment を中央に設定し Rect Transform - Width を大きくするとよいでしょう
 - TextMesh Pro の詳しい使い方は [TextMeshProの使い方](https://qiita.com/hinagawa/items/b606c6a2fd56d559a375) を参照したり、アセットに付属しているサンプルシーンやプレハブを参考にしてください
 
+### 課題
+
+タイトル画面を飾り付けてください。
+
+- TextMesh Pro を活用してタイトル文字を自由に飾り付けてください
+- できる人は TextMesh Pro を使った日本語のタイトルを表示してみましょう。無料のフォントは [こちら](https://freesoft-100.com/web/freefont.html) からダウンロードできます。
+- 背景を適当に飾り付けてもよいです。できる人は Animation を使ってみましょう
+
 ## スタートボタンを作る
 
 - UI > Button でオブジェクトを作り、設定する
