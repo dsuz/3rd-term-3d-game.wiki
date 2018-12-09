@@ -7,5 +7,6 @@
 * [[5th week]]
 * [[6th week]]
 * [[7th week]]
+* [[8th week]]
 
 Unity の操作方法に慣れるには[はじめてのUnity](http://tutorial.unity3d.jp/)がおすすめです。
