@@ -1,6 +1,6 @@
 # ターンベースのネットワークゲームを作る
 
-## スタンドアローンの三目並べ（〇×ゲーム, tic-tac-toe）を作る
+##スタンドアローンの三目並べ（〇×ゲーム, tic-tac-toe）を作る
 
 参考: [Creating a Tic-Tac-Toe game using only the UI](https://unity3d.com/jp/learn/tutorials/tic-tac-toe/introduction-and-setting-project?playlist=17111)
 
@@ -32,7 +32,7 @@ Hierarchy 上で以下のようにオブジェクトを作る
 
 ### Check を配置する
 
-- CheckPrefab を枠内に全部で 9 つ配置する
+- CheckPrefab を GamePanel 内に全部で 9 つ配置する
 - Anchor は 0.08～0.28、0.4～0.6、0.72～0.92 で設定する
 - ９つ配置したら、左上から順番に名前を Check0, Check1, ... , Check8 に変える
 
