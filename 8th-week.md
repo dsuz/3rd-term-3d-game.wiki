@@ -64,4 +64,4 @@ Hierarchy 上で以下のようにオブジェクトを作る
 - CheckPrefab に Photon View コンポーネントを追加する
 - Manager オブジェクトに Photon View コンポーネントを追加する
 - BtnStart オブジェクトの OnClick に割り当てている関数を TTTManager.OnClickStartButton に変える
-- 実行して動作確認する
+- Build Settings でシーンを追加し、ビルド→実行して動作確認する
