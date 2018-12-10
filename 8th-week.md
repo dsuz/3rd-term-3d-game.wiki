@@ -1,6 +1,13 @@
 # ターンベースのネットワークゲームを作る
 
-##スタンドアローンの三目並べ（〇×ゲーム, tic-tac-toe）を作る
+今日学ぶこと
+
+- ターン管理の基本として三目並べを作る
+- Photon の RPC を利用してターンベースのネットワークゲーム（三目並べ）を作る
+- UI を比率で指定することにより、配置の乱れない UI を作る
+- ログファイルを使って動作確認することを学ぶ
+
+## スタンドアローンの三目並べ（〇×ゲーム, tic-tac-toe）を作る
 
 参考: [Creating a Tic-Tac-Toe game using only the UI](https://unity3d.com/jp/learn/tutorials/tic-tac-toe/introduction-and-setting-project?playlist=17111)
 
