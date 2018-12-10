@@ -51,6 +51,7 @@ Hierarchy 上で以下のようにオブジェクトを作る
   - Txt P1 に TxtP1 をアサインする
   - Txt P2 に TxtP2 をアサインする
   - Start Button に BtnStart をアサインする
+-　BtnStart オブジェクトの OnClick に TTTManager.StartGame() をアサインする
 
 ### 動作確認
 
