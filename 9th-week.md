@@ -29,9 +29,24 @@
 RenderTexture, Reflection Probe の使いどころについて考えてみる
 
 ## Occlusion Culling 
-- [Navmesh_101](https://github.com/dsuz/navmesh_101/wiki) をまず完了する
-- 壁を高くするとともに MultiPurposeCameraRig の Pivot の Transform を調整して、真後ろの近くから狙う。これにより視界を悪くする。
+- Test シーンに壁で迷路を作る
+- 壁を高くするとともにカメラを調整して、真後ろの近くから狙う。これにより視界を悪くする。
 - 壁を動かした時は NavMesh の Bake を忘れないように
 - 壁を Occluder Static かつ Occludee Static に設定する
 - メニューの Window > Rendering > Occulusion Culling から Bake する
 - 実行して Game ビューとシーンビューを両方確認し、Game ビューで映っていない壁がシーンビューから消えていることを確認する
+
+## Joint を使ってみる
+- Test シーンを開く
+- 大きさ 0.1 の Sphere を上空に配置する。これを支点とする
+- Cube を使って太さ 0.1、長さ 2 の棒作り、支点の真下に来るように配置する
+- Cube を使って厚さ 0.1 の板を作り、棒の真下に来るように配置する
+- ３つのオブジェクトに Rigidbody を追加する
+  - 支点は重力で動かないよう Constraint を使って Position を固定する
+  - 板は地面と平行状態に保たれるよう Constraint を使って Rotation を制限する
+- 棒に Hinge Joint を２つ追加し、支点・板と接続する
+- 支点に MovingPlatformController を追加する
+- 実行して、ブランコのような動きをすることを確認する
+- プレイヤーを操作して板に乗ってみて、以下を確認する
+  - プレイヤーが乗ってもブランコの動きに影響が出ない
+  - プレイヤーがブランコに乗った後、ブランコの動きに合わせてプレイヤーが動く必要がある
