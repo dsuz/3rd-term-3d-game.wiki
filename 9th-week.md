@@ -50,3 +50,18 @@ RenderTexture, Reflection Probe の使いどころについて考えてみる
 - プレイヤーを操作して板に乗ってみて、以下を確認する
   - プレイヤーが乗ってもブランコの動きに影響が出ない
   - プレイヤーがブランコに乗った後、ブランコの動きに合わせてプレイヤーが動く必要がある
+
+## Rigidbody を使った PlayerController を作る
+- Assets/Resources/PlayerPrefab を duplicate し、名前を PlayerRigidbodyPrefab にする
+- PlayerRigidbodyPrefab から Photon 関係のコンポーネントと PlayerController を削除する
+- PlayerControllerRigidbody スクリプトを新規に作る
+- シーン上の Player オブジェクトを無効にする
+- PlayerRigidbodyPrefab をシーンに配置してオブジェクト名を Player に変える
+- Player に以下の設定を追加する
+  - PlayerControllerRigidbody コンポーネントを追加する
+  - Sphere Collider を追加して Is Trigger にチェックを入れ、Radius を 0.15 にする
+  - Capsule Collider を追加して Center - Y: 0.5、Radius: 0.15 に変更する
+- カメラの Target を今作った Player に変える
+- 実行して、プレイヤーがブランコに乗った時に先ほどと動きが違うことを確認する
+
+※この PlayerControllerRigidbody のポイントは接地判定です
