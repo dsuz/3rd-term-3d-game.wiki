@@ -54,7 +54,7 @@ RenderTexture, Reflection Probe の使いどころについて考えてみる
 ## Rigidbody を使った PlayerController を作る
 - Assets/Resources/PlayerPrefab を duplicate し、名前を PlayerRigidbodyPrefab にする
 - PlayerRigidbodyPrefab から Photon 関係のコンポーネントと PlayerController を削除する
-- PlayerControllerRigidbody スクリプトを新規に作る
+- [PlayerControllerRigidbody](https://github.com/dsuz/3rd-term-3d-game/blob/45d05282578dceec2b496b1ad5c80451c8d88092/Assets/PlayerControllerRigidbody.cs) スクリプトを新規に作る
 - シーン上の Player オブジェクトを無効にする
 - PlayerRigidbodyPrefab をシーンに配置してオブジェクト名を Player に変える
 - Player に以下の設定を追加する
