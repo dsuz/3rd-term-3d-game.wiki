@@ -59,6 +59,7 @@ RenderTexture, Reflection Probe の使いどころについて考えてみる
 - PlayerRigidbodyPrefab をシーンに配置してオブジェクト名を Player に変える
 - Player に以下の設定を追加する
   - PlayerControllerRigidbody コンポーネントを追加する
+  - Rigidbody コンポーネントの Freeze Rotation にチェックを入れる
   - Sphere Collider を追加して Is Trigger にチェックを入れ、Radius を 0.15 にする
   - Capsule Collider を追加して Center - Y: 0.5、Radius: 0.15 に変更する
 - カメラの Target を今作った Player に変える
