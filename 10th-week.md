@@ -1,6 +1,8 @@
 ## Topics
 - Unity 2018 でデバッグする時はアセットフォルダのコピーが必要
-- 条件付きブレークポイント (conditional breakpoint)
+  - %userprofile%\AppData\Local\Unity\cache\packages\packages.unity.com からプロジェクト内にファイルを移動する必要がある
+  - 詳しくは [Error building project with visual studio in Unity 2018 : Unity Package Source file not found error](https://forum.unity.com/threads/error-building-project-with-visual-studio-in-unity-2018-unity-package-source-file-not-found-error.530766/) で議論されている
+- 条件付きブレークポイント (conditional breakpoint) を使ってみる
 
 ## ProBuilder をインポート（インストール）する
 メニューの Window > Packaga Manager を選び、All を選んでリストの中から ProBuilder を選んでて Install ボタンを押す
@@ -24,3 +26,6 @@
 - New Shape Tool を使って Stair を作る - 各パラメーターをいじってどのような階段ができるか確認する。Build Stair を押して Stair を作る
 - ツールボックスを使って形を変えてみる
 - Material を設定して色を変えてみる
+
+## 早めに終わったら
+先週分の joint をやってみる
