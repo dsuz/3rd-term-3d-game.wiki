@@ -41,6 +41,5 @@
 - Icosahedron
 - Torus
 
-
 ## 早めに終わったら
 先週分の joint をやってみる
