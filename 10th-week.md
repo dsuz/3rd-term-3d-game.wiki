@@ -103,7 +103,7 @@
   - Exclude Faces 面を押し出す
   - Delete Faces 面を削除する
   - Flip Face Normals 面のメッシュ（とコライダー）の方向を逆転させる
-  - Merge Faces Face を結合する
+  - Merge Faces 選択した複数の面を結合する
   - Flip Face Edge
 
 ### 参考資料
