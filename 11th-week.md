@@ -2,6 +2,9 @@
 
 今回は Particle System の各パラメーターについて学び、まずは既存のパーティクルを編集して変えることができるようになることをまず目指す。
 
+今回使う素材をダウンロードしてインポートする。
+[ダウンロード](https://github.com/dsuz/3rd-term-3d-game/blob/11th-week/unitypackages/ParticleEffectResources.unitypackage)
+
 ## Particle　System のオブジェクトを作る
 
 Hierarchy ビューでシーンのルートを右クリックして GameObject > Effects > Particle System
@@ -32,12 +35,7 @@ Hierarchy ビューでシーンのルートを右クリックして GameObject >
 - Max Particles: 放出されるパーティクルの最大数
 - Stop Action: パーティクルの再生が停止した時に何が起きるかを設定する
 
-### 全部のパラメーターの解説を知りたいなら
-
-- [Unity パーティクルシステム 基本説明](http://hayakawa-pencil-1951.hatenablog.com/entry/2016/08/06/065309)
-- [Unity パーティクルシステム超入門](https://qiita.com/nenjiru/items/04d5dc9f518125394b19)
-- [Unity ゲームエフェクト入門（書籍）](https://www.amazon.co.jp/dp/4798144126)
-- "particle" "prewarm" "start speed" "start delay" のようなキーワードで検索するとよい
+[全てのプロパティ](https://docs.unity3d.com/ja/current/Manual/PartSysMainModule.html)
 
 ### 既存のパーティクルを編集してみる
 
@@ -55,6 +53,8 @@ Emission モジュールでは Particle の放出量を決める
 - Rate over Distance: 移動距離当たりの放出量
 - Busts: Time, Count, Cycles, Interval で「どのタイミングで」「いくつのパーティクルを」「何回」「どれくらいの間隔で」放出するか決める。なお Interval を 0.02 より小さくすると、放出されるパーティクルが少なくなる
 
+[全てのプロパティ](https://docs.unity3d.com/ja/current/Manual/PartSysEmissionModule.html)
+
 ここでまた既存のパーティクルを編集してみる
 
 ExplosionMobile の Sparks を編集してみるとよい
@@ -67,6 +67,8 @@ Shape モジュールではパーティクルが放出される形状を設定�
 - Texture: テクスチャを貼る
 - Position, Rotation, Scale: パーティクル射出方向を制御する
 
+[全てのプロパティ](https://docs.unity3d.com/ja/current/Manual/PartSysShapeModule.html)
+
 ### Size over Lifetime モジュール
 
 Size over Lifetime モジュールでは時間（寿命）経過に伴ってパーティクルのサイズを変化させる設定をする
@@ -74,16 +76,33 @@ Size over Lifetime モジュールでは時間（寿命）経過に伴ってパ�
 - Separate Axes: デフォルトでは x, y, z 軸すべてのサイズが変化するが、これを有効にすると x, y, z 軸それぞれにサイズ変化を設定することができる
 - Size: 大きさを設定する
 
-## Hit Effect を作ってみる
+[全てのプロパティ](https://docs.unity3d.com/ja/current/Manual/PartSysSizeOverLifeModule.html)
+
+### Render Mode モジュール
+
+パーティクルの形、マテリアル、表示順などを設定をする
+
+- Remder Mode: Billboard ではそのまま表示する。Stretched Billboard では延ばして表示する。
+- Material: パーティクルにマテリアルを指定する
+- Pivot: パーティクルの位置をずらす軸を設定する
+
+[全てのプロパティ](https://docs.unity3d.com/ja/current/Manual/PartSysRendererModule.html)
+
+### もっとたくさんのパラメーター解説を一覧で知りたいなら
+
+- [Unity パーティクルシステム 基本説明](http://hayakawa-pencil-1951.hatenablog.com/entry/2016/08/06/065309)
+- [Unity パーティクルシステム超入門](https://qiita.com/nenjiru/items/04d5dc9f518125394b19)
+- [Unity ゲームエフェクト入門（書籍）](https://www.amazon.co.jp/dp/4798144126)
+- "particle" "prewarm" "start speed" "start delay" のようなキーワードで検索するとよい
+
+## Hit Effect を作る
 
 ここまで学んだものを使って攻撃のヒットエフェクトを作る。
 
-- リソース（テクスチャ）をダウンロードする
-  - https://github.com/dsuz/3rd-term-3d-game/blob/11th-week/unitypackages/HitEffectResources.unitypackage をダウンロードしてインポートする
-- 次のような親子関係の Particle System のオブジェクトを作る
-  -  親: par1_alpha（爆発の中心となる光のエフェクト）
-  -  子: parline1_add（星のように飛び散るエフェクト）
-  -  子: ring1_add（輪っかが大きくなるエフェクト）
+- 次の名前の Particle System のオブジェクトを作る
+  -  par1_alpha（爆発の中心となる光のエフェクト）
+  -  parline1_add（星のように飛び散るエフェクト）
+  -  ring1_add（輪っかが大きくなるエフェクト）
 - par1_alpha を設定する
   - Renderer モジュールを以下のように設定する
     - Material: eff_par2_alpha
@@ -135,4 +154,75 @@ Size over Lifetime モジュールでは時間（寿命）経過に伴ってパ�
     - Bursts: 0, 1, 1, 0
   - Shape モジュールはオフにする
   - Size over Lifetime モジュールを以下のように設定する
-    - Size: Curve を選び、プリセットカーブの左から2目（まっすぐ大きくなる）を選ぶ
+    - Size: Curve を選び、プリセットカーブの左から2つ目（まっすぐ大きくなる）を選ぶ
+- エフェクトを重ねるためにオブジェクトの親子関係を設定する
+  - parline1_add, ring1_add を par1_alpha の子に設定する
+
+## その他のモジュール
+
+### Color over Lifetime モジュール
+
+Size over Lifetime モジュールでは時間（寿命）経過に伴ってパーティクルの色を変化させる
+
+[マニュアル](https://docs.unity3d.com/ja/current/Manual/PartSysColorOverLifeModule.html)
+
+## ビームを作る
+
+ここまで学んだ設定を組み合わせてビームエフェクトを作る。
+
+- 次の名前の Particle System オブジェクトを作る
+  - glitter1_add（輝き）
+  - parline1_add（ビーム）
+  - parline1_alpha
+- glitter1_add の Particle System を設定する
+  - Renderer モジュールを次のように設定する
+    - Material: eff_glitter1_add
+  - Main モジュールを以下のように設定する
+    - Looping: Off
+    - Start Lifetime: 0.2
+    - Start Speed: 0
+    - Start Size: Random Between Two Constants, 2, 3
+    - Start Rotation: Random Between Two Constants, 0, 360
+    - Start Color: 86, 171, 255, 255
+  - Emission モジュールを以下のように設定する
+    - Rate: 25
+  - Shape モジュールを Off にする
+  - Size over Lifetime モジュールを次のように設定する
+    - Size: Curve を選び、プリセットカーブの左から３つ目（まっすぐ小さくなる）を選ぶ
+- parline1_add の Particle System を設定する
+  - Renderer モジュールを次のように設定する
+    - Render Mode: Stretched Billboard
+    - Length Scale: 5
+    - Material: eff_parline_add
+  - Main モジュールを以下のように設定する
+    - Looping: Off
+    - Start Lifetime: 0.3
+    - Start Speed: -0.1
+    - Start Size: 8
+  - Emission モジュールを以下のように設定する
+    - Rate: 15
+  - Shape モジュールを Off にする
+  - Color over Lifetime モジュールを白→青に変わるように設定する
+    - ３～４段階にグラデーションを設定するとよい
+  - Size over Lifetime モジュールを次のように設定する
+    - Size: Curve を選び、0.5 くらいから 1 になるようカーブを設定する
+- parline1_alpha の Particle System を設定する
+  - Renderer モジュールを次のように設定する
+    - Render Mode: Stretched Billboard
+    - Length Scale: 5
+    - Sorting Fudge: -100
+    - Material: eff_parl1_alpha
+  - Main モジュールを以下のように設定する
+    - Looping: Off
+    - Start Lifetime: 1
+    - Start Speed: 20
+    - Start Size: Random Between Two Constants, 0.1, 0.2
+    - Start Color: 150, 238, 255, 255
+  - Emission モジュールを以下のように設定する
+    - Rate: 100
+  - Shape モジュールを次のように設定する
+    - Shape: Cone
+    - Angle: 3
+    - Radius: 0.25
+  - Color over Lifetime モジュールで徐々に透明になるよう設定する
+- 各オブジェクトの親子関係を設定し、レーザーが射出する位置にキラキラを置くようにする
