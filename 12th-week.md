@@ -1,3 +1,5 @@
+今回のテーマは Post-Processing です。これは Unity 2017 までは Image Effect と呼ばれていました。現在でも Image Effect はアセットストアから [Legacy Image Effects](https://assetstore.unity.com/packages/essentials/legacy-image-effects-83913) としてインポートできますが、組み込みの新しい機能である Post-Processing を使っていきましょう。
+
 # 準備
 
 - [Sci-Fi Styled Modular Pack](https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-styled-modular-pack-82913) をインポートする
