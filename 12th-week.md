@@ -5,6 +5,7 @@
 - [Sci-Fi Styled Modular Pack](https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-styled-modular-pack-82913) をインポートする
 - outpost with snow シーンを開く
 - FPSController を配置する
+- glass_panel_1_door オブジェクトの Box Collider を無効にする（ドアを通り抜けるため）
 
 # Post Processing をインポートする
 
@@ -23,6 +24,8 @@
   - Layer を PostProcessing に変える
 
 # Post Processing を試す
+
+よく使う Ambient Occlusion, Depth of Field をまず試してみる。
 
 ## Ambient Occlusion
 
@@ -44,3 +47,31 @@
   - Environment の Ambient Mode を Baked にする
   - Lightmpping Setting の Ambient Occlusion を有効にする
 - Light を Generate する
+
+## Depth of Field
+
+フォーカスがあたっているところはくっきり、そうでないところはぼやかして描画する
+
+- PostProcessingManager オブジェクトの Post Process Volume コンポーネントにある Add effect... ボタンを押す
+- Unity > Depth of Field を選ぶ
+- Focus Distance をチェックして値を小さくしていくと、見た目が変わる
+- 設定値の意味は以下の通り
+  - Aperture: カメラの口径
+  - Focul Length: レンズとフィルムの距離
+
+### その他
+
+FramerateCounter を使って処理がどれくらい重くなるか調べてみる。
+
+# その他の Post Processing
+
+## Screen-Space Reflection
+
+- SD_unitychan_Humanoid シーンを開いて Reflection Probe オブジェクトを無効にし、Post Processing の設定をする
+- Post Process Volume コンポーネントに Screen Space Reflection を追加し、Preset に Overkill を選ぶ
+- Screen Space Reflection の警告に従い、カメラの Rendering Path を deferred に変える
+- Plane の Material を変更し、Smoothness と Metallic を大きくして、反射の様子を確認する
+
+## Motion Blur
+
+V2 ではなぜか非常に弱い Blur しかかけられなかった。Asset Store からダウンロードしたものを使ったほうがよいだろう。
