@@ -86,9 +86,9 @@ V2 ではなぜか非常に弱い Blur しかかけられなかった。Asset St
 
 # Timeline
 
-Timeline 
+Timeline とは、プログラミングするのではなくシーケンスでアニメーション等を制御する仕組みです。Unity 2018 から追加されました。
 
-## 最も簡単な例：Cube を回転させる
+## Animation Track を使う：Cube を回転させる
 
 - シーン内に Cube を置く
 - Cube に Playable Director コンポーネントを追加する
@@ -108,3 +108,26 @@ Timeline
 3. その位置で操作したい項目に対して Add Key して値を設定する
 4. Rec を停止する
 5. ヘッドを移動 > Rec 開始（> 必要ならば Add Key）> 値を設定 > Rec 停止、を繰り返す
+
+## Activation Track を使う
+
+- Timeline ウインドウから Add > Activation Track を選ぶ
+- トラック上の None （Game Object) に対して適当な GameObject をアサインする
+- シーケンス上の "Active" の範囲を変更し、プレビューを確認する
+
+## キャラクターモデルに対して Animation Track を使う
+
+- SD_unitychan_humanoid プレハブをシーンに置き、余計なスクリプトを無効にする
+- Timeline ウインドウから Add > Animation Track を選ぶ
+- トラック上の None (Animator) に SD_unitychan_humanoid オブジェクトをアサインする
+- Animation（SD_unitychan_motion_humanoid に含まれる Standing@loop, Salute, Running@loop など）を Project ウインドウからシーケンスにドラッグ＆ドロップする
+- シーケンス上のアニメーションの再生位置や長さを調整し、プレビューを再生する
+
+## Audio Track を使う
+
+- 引き続き同じ Timeline を使う
+- Timeline ウインドウから Add > Audio Track を選ぶ
+- SD_unitychan_humanoid オブジェクトに Audio Source を追加する
+- SD_unitychan_humanoid オブジェクトをトラック上の None (Audio Source) にドラッグ＆ドロップする
+- CasualGameSounds に含まれる AudioClip (DM-CGS-??) をシーケンス上にドラッグ＆ドロップする
+- シーケンス上の AudioClip の再生位置や長さを調整し、プレビューを再生する
