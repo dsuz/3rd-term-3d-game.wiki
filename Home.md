@@ -1,16 +1,16 @@
 3D ゲームを作るクラスのカリキュラムです。
 
-* [[1st week]]
-* [[2nd week]]
-* [[3rd week]]
-* [[4th week]]
-* [[5th week]]
-* [[6th week]]
-* [[7th week]]
-* [[8th week]]
-* [[9th week]]
-* [[10th week]]
-* [[11th week]]
-* [[12th week]]
+* [[1st week]] Standard Assets
+* [[2nd week]] 3D TPS アクションゲーム
+* [[3rd week]] Audio, UI, Animation
+* [[4th week]] Mecanim, Animation Event
+* [[5th week]] Character Controller, Mecanim
+* [[6th week]] HP ゲージ, TextMesh Pro
+* [[7th week]] Photon Realtime
+* [[8th week]] ターン制御, Photon RPC
+* [[9th week]] RenderTexture, Reflection Probe, Occlusion Culling, Joint
+* [[10th week]] ProBuilder
+* [[11th week]] Particle System
+* [[12th week]] Post Processing, Timeline
 
 Unity の操作方法に慣れるには[はじめてのUnity](http://tutorial.unity3d.jp/)がおすすめです。
