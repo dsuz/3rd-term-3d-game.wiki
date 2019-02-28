@@ -5,7 +5,7 @@
 * [[3rd week]] Audio, UI, Animation
 * [[4th week]] Mecanim, Animation Event
 * [[5th week]] Character Controller, Mecanim
-* [[6th week]] HP ゲージ, TextMesh Pro
+* [[6th week]] UI コンポーネントを使って HP ゲージを作る, TextMesh Pro
 * [[7th week]] Photon Realtime
 * [[8th week]] ターン制御, Photon RPC
 * [[9th week]] RenderTexture, Reflection Probe, Occlusion Culling, Joint
