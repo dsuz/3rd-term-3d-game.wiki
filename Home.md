@@ -1,7 +1,7 @@
 3D ゲームを作るクラスのカリキュラムです。
 
-* [[1st week]] Standard Assets
-* [[2nd week]] 3D TPS アクションゲーム
+* [[1st week]] Standard Assets を使って Unity Editor の基本操作や Unity でできることを確認する
+* [[2nd week]] 3D TPS アクションゲームを作る
 * [[3rd week]] Audio, UI, Animation
 * [[4th week]] Mecanim, Animation Event
 * [[5th week]] Character Controller, Mecanim
